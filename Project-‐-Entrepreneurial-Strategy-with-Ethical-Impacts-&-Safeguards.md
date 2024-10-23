@@ -3,7 +3,7 @@ CustServer aims to provide small businesses with customised AI-driven customer s
 Key stakeholders are small business owners who will benefit from improved customer satisfaction, their customers seeking prompt support, and the AI development team. Most data storage and computation will be on the computer and secured in the cloud which will allow for quick updates and easy access to customer interactions and order information. The system will ensure that our AI swiftly handles common inquiries related to order tracking, returns, and technical support. By leveraging AI technology, CustServer not only streamlines customer interactions but also helps small businesses enhance their online presence and operational efficiency.
 
 
-## 2:ONE Objective and Key Result OKR
+# 2:ONE Objective and Key Result OKR
 CustServer will achieve a 30% increase in customer satisfaction ratings for small businesses using CustServer's AI support system within the first six months of implementation. A comprehensive customer feedback survey will be conducted for 100 small businesses, utilising CustServer’s AI system to measure satisfaction and effectiveness of the system. Small business owners who are key stakeholders include local retailers, service providers or online shops with less than 50 employees. These businesses may vary in ownership demographics, including gender and race, reflecting the entrepreneurship diversity.These businesses often operate on tight budgets and  focus on customer retention to maximise revenue. A higher customer satisfaction rating can lead to increased customer loyalty which will directly affect their profitability.
 Customers of small businesses are also stakeholders. The customer base may range from local community members to online shoppers of various age groups, income levels, and interests who are likely to appreciate responsive service. Improved support through CustServer’s AI will enhance their overall shopping experience, making them more likely to recommend the business to others. 
 CustServer’s AI Development Team, which is also a stakeholder, will be directly involved in analyzing feedback to refine the AI’s capabilities, ensuring it meets the specific needs of small businesses and their customers.
@@ -12,7 +12,7 @@ While not directly involved, government initiatives by the government to support
 By focusing on this OKR, CustServer can ensure that all stakeholders are engaged and that the service provided meets the needs of small businesses and their customers effectively.
 
 
-### 3: Ethical Impact(s)/Issue(s).
+# 3: Ethical Impact(s)/Issue(s).
 For CustServer's objective of achieving an increase in customer satisfaction ratings through AI-driven support systems, several ethical issues may arise. This may include data privacy, transparency, and the potential for biased responses [1]. The ethical implications of these issues can be highlighted through scenarios where customers might unknowingly share sensitive information with the AI, which could lead to privacy breaches. The United States v. Jones case illustrates the complexities of privacy in the digital age, where the Supreme Court emphasized that "the Government's physical intrusion on Jones's property to gather information is a violation of the Fourth Amendment [2].” Similarly, data collected by CustServer’s AI could be perceived as invasive if users are not adequately informed about how their information is used.
 
 
@@ -54,7 +54,7 @@ high
 low
 low
 
-#  Analysis of Ethical Impact Risk:
+## Analysis of Ethical Impact Risk:
 Customer Stakeholder:
 The financial risks for customers using the AI support system are low because there’s no direct financial loss associated with the use of the system. However, indirect impacts may occur if privacy breaches damage a business's reputation, potentially increasing costs for the business, which could lead to higher prices for consumers. Privacy risk is high due to the potential for sensitive customer data to be collected and misused. Customers may be unaware of what information is stored or how it is utilized, leading to feelings of discomfort and distrust. The conflicting interest risk is mid-level. While customers seek efficient support, they also value transparency about data usage. CustServer must balance the need for data collection with the ethical obligation to inform customers about their data privacy rights. Lastly, there is a mid-level risk of violating rights if customers’ data is mishandled or if there’s a lack of consent for data usage.
 Small Business Owner Stakeholder:
@@ -65,7 +65,7 @@ Industry Organizations Stakeholder:
 Industry organizations face low financial risks, as their role is primarily supportive rather than operational. Privacy risks are mid-level; they may advocate for small businesses but must also address the need for ethical data usage. Conflicting interest risks are low since their mission aligns with promoting ethical business practices. The risk of rights violations is low, assuming they continue to support ethical standards within the industry.
 Government Stakeholder:
 Governments encounter mid-level financial risks associated with potential legal consequences if businesses fail to comply with data protection laws. Privacy risks are high, as government oversight may increase scrutiny of data handling practices. While there is a low conflicting interest risk, government entities have an obligation to protect citizens' rights and privacy. The risk of rights violations remains low, provided they enact and enforce effective privacy regulations.
-## 4: Ethical Safeguards. 
+# 4: Ethical Safeguards. 
 To address the ethical impacts identified in the OKR, CustServer will implement several key safeguards aimed at enhancing transparency, protecting user privacy, and ensuring ethical data usage [3].
 Safeguard 1: Transparency Indicators
 To ensure that customers are aware of how their data is being used, CustServer will implement both auditory and visual indicators when data is being collected [4]. This can include Auditory Alerts which is an announcement stating that data collection is occurring and Visual Indicators which is a blinking light on the user interface that activates when the AI is processing or recording interactions.
@@ -79,7 +79,7 @@ To ensure that user acceptance metrics are not skewed by demographic biases, we 
 These safeguards will ensure that CustServer maintains ethical standards while enhancing customer satisfaction and trust in the AI-driven support system. By actively involving diverse      stakeholders in the design and implementation phases, we aim to create a more ethical and user-friendly product.
 
 
-### 5: References. 
+# 5: References. 
 
 
 [1]	H. B. Lee and R. J. Roberts, “Data Privacy: The Ethical Implications for AI and                                           Machine Learning,” AI & Society, vol. 35, no. 2, pp. 467-478, 2020. doi: 10.1007/s00146-019-00941-1.
