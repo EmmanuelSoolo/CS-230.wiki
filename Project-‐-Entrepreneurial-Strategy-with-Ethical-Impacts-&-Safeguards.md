@@ -54,7 +54,7 @@ high
 low
 low
 
-###  Analysis of Ethical Impact Risk:
+> Analysis of Ethical Impact Risk:
 Customer Stakeholder:
 The financial risks for customers using the AI support system are low because there’s no direct financial loss associated with the use of the system. However, indirect impacts may occur if privacy breaches damage a business's reputation, potentially increasing costs for the business, which could lead to higher prices for consumers. Privacy risk is high due to the potential for sensitive customer data to be collected and misused. Customers may be unaware of what information is stored or how it is utilized, leading to feelings of discomfort and distrust. The conflicting interest risk is mid-level. While customers seek efficient support, they also value transparency about data usage. CustServer must balance the need for data collection with the ethical obligation to inform customers about their data privacy rights. Lastly, there is a mid-level risk of violating rights if customers’ data is mishandled or if there’s a lack of consent for data usage.
 Small Business Owner Stakeholder:
