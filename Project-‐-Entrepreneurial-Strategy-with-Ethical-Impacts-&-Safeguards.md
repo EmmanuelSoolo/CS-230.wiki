@@ -1,4 +1,4 @@
-# 1: Company Summary
+````# 1: Company Summary
 CustServer aims to provide small businesses with customised AI-driven customer support systems which will be designed specifically for their needs. Our service will enable these businesses to operate around the clock, thus offering immediate assistance to customers without requiring a dedicated customer service team. By integrating company policies and frequently asked questions into a closed AI system, Custserver will help small brands maintain competitive customer service and also help them thrive in an increasingly digital world. 
 Key stakeholders are small business owners who will benefit from improved customer satisfaction, their customers seeking prompt support, and the AI development team. Most data storage and computation will be on the computer and secured in the cloud which will allow for quick updates and easy access to customer interactions and order information. The system will ensure that our AI swiftly handles common inquiries related to order tracking, returns, and technical support. By leveraging AI technology, CustServer not only streamlines customer interactions but also helps small businesses enhance their online presence and operational efficiency.
 
@@ -54,7 +54,8 @@ high
 low
 low
 
-> Analysis of Ethical Impact Risk:
+
+Analysis of Ethical Impact Risk:
 Customer Stakeholder:
 The financial risks for customers using the AI support system are low because there’s no direct financial loss associated with the use of the system. However, indirect impacts may occur if privacy breaches damage a business's reputation, potentially increasing costs for the business, which could lead to higher prices for consumers. Privacy risk is high due to the potential for sensitive customer data to be collected and misused. Customers may be unaware of what information is stored or how it is utilized, leading to feelings of discomfort and distrust. The conflicting interest risk is mid-level. While customers seek efficient support, they also value transparency about data usage. CustServer must balance the need for data collection with the ethical obligation to inform customers about their data privacy rights. Lastly, there is a mid-level risk of violating rights if customers’ data is mishandled or if there’s a lack of consent for data usage.
 Small Business Owner Stakeholder:
